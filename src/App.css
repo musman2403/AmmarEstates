@@ -1,0 +1,79 @@
+/* Clean up App.css for custom design */
+.app-wrapper {
+  background: var(--bg-dark);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+main {
+  min-height: 100vh;
+}
+
+/* Base styles for sections to ensure consistency */
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Specific section backgrounds */
+#hero {
+  background: #000;
+}
+
+#services {
+  background: #0a0a0a;
+}
+
+#properties {
+  background: #111;
+}
+
+#agents {
+  background: #0a0a0a;
+}
+
+#testimonials {
+  background: #111;
+}
+
+#contact {
+  background: #050505;
+}
+
+/* Animations for scroll reveals */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  animation: slideUp 1s ease-out forwards;
+}
+
+/* Custom button styles for common use */
+.glass-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  color: var(--text-main);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+}
