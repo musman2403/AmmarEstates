@@ -1,6 +1,6 @@
 import React from 'react';
 import Navbar from './components/Navbar';
-import Hero from './components/Hero';
+import Hero1 from './components/Hero1';
 import WhyChooseUs from './components/WhyChooseUs';
 import Services from './components/Services';
 import Properties from './components/Properties';
@@ -20,7 +20,7 @@ function App() {
       
       <main>
         {/* Section 1: Hero with Background Video (Search + Stats) */}
-        <Hero />
+        <Hero1 />
         
         {/* Section 2: Why Choose Us (Trust and Heritage) */}
         <WhyChooseUs />

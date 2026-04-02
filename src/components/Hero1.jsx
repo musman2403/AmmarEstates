@@ -1,9 +1,9 @@
 import React from 'react';
 import { Search, MapPin, Building, DollarSign } from 'lucide-react';
 import { motion } from 'framer-motion';
-import './Hero.css';
+import './Hero1.css';
 
-const Hero = () => {
+const Hero1 = () => {
   return (
     <div id="hero" className="hero-container">
       <video
@@ -86,4 +86,4 @@ const Hero = () => {
   );
 };
 
-export default Hero;
+export default Hero1;
